@@ -1,3 +1,5 @@
+🤓
+
 * Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
 * Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 
 * Ik kan GET en POST routes aanmaken en request parameters gebruiken 
