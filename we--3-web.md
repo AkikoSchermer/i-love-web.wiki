@@ -15,7 +15,7 @@ Tijdens FDND
 
 Stacks
 - Welke stacks gebruiken bedrijven (bewust gekozen)
-- Funda ( nuxt, typewriter)
+- Funda ( nuxt, typescript)
 - Agile 
 
 Animaties
